@@ -1,0 +1,6 @@
+{
+  "name": "Cockroach Janata Party",
+  "description": "एक सोशल मीडिया और चैट ऐप कॉकरोच जनता पार्टी के लिए, जहाँ आप फोटो-वीडियो पोस्ट कर सकते हैं, लाइक-कमेंट-शेयर कर सकते हैं, रीयल-टाइम चैट और ग्रुप बना सकते हैं और एआई-संचालित कंटेंट मॉडरेशन की सुविधा भी है।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
